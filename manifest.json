@@ -1,0 +1,9 @@
+{
+  "name": "Point da Carne · Painel",
+  "short_name": "Painel Point",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f3ef",
+  "theme_color": "#7a1f1f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
